@@ -120,8 +120,8 @@ or publishing to npm.
 Include trailers on AI-assisted commits:
 
 ```text
-Assisted-by: OpenAI Codex
 AI-Contribution: Design, Implementation, Testing
+Co-authored-by: Codex <codex@openai.com>
 ```
 
 Use a separate pair for each assistant. List only the contributions that
